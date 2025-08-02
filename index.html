@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jitware | Premium Digital Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-gradient">Jitware</span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="nav-link text-gray-700 hover:text-primary px-3 py-2 font-medium">Diensten</a>
+                    <a href="#cases" class="nav-link text-gray-700 hover:text-primary px-3 py-2 font-medium">Cases</a>
+                    <a href="#blog" class="nav-link text-gray-700 hover:text-primary px-3 py-2 font-medium">Blog</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-primary px-3 py-2 font-medium">Over ons</a>
+                    <a href="#contact" class="btn-primary text-white px-6 py-2 rounded-full">Contact</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden hidden flex-col space-y-4 px-4 pb-6 bg-white shadow-lg">
+            <a href="#services" class="block text-gray-700 hover:text-primary py-2">Diensten</a>
+            <a href="#cases" class="block text-gray-700 hover:text-primary py-2">Cases</a>
+            <a href="#blog" class="block text-gray-700 hover:text-primary py-2">Blog</a>
+            <a href="#about" class="block text-gray-700 hover:text-primary py-2">Over ons</a>
+            <a href="#contact" class="block btn-primary text-white px-4 py-2 rounded-full text-center">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-32 pb-20 md:pt-40 md:pb-32 relative overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-black/10 to-black/30"></div>
+            <div class="absolute top-0 left-0 w-full h-full bg-[url('https://images.unsplash.com/photo-1639762681057-408e52192e55?q=80&w=2232&auto=format&fit=crop')] bg-cover bg-center opacity-20"></div>
+            <div class="absolute -bottom-32 -left-32 w-64 h-64 rounded-full bg-primary/20 blur-3xl"></div>
+            <div class="absolute -top-32 -right-32 w-64 h-64 rounded-full bg-accent/20 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0 md:pr-12">
+                    <div class="mb-6">
+                        <span class="hero-glass px-4 py-2 rounded-full text-sm font-medium inline-flex items-center">
+                            <span class="w-2 h-2 bg-accent rounded-full mr-2"></span>
+                            Premium digitale oplossingen
+                        </span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 slide-in">Meer klanten dankzij <span class="text-gradient">strategische</span> zichtbaarheid</h1>
+                    <p class="text-xl md:text-2xl mb-8 opacity-90 fade-in delay-100">Wij combineren webdesign, SEO en AI om jouw bedrijf online te laten groeien met meetbare resultaten.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 fade-in delay-200">
+                        <a href="#contact" class="btn-primary px-8 py-4 rounded-full font-bold text-center">Vraag gratis analyse aan</a>
+                        <a href="#cases" class="btn-secondary px-8 py-4 rounded-full font-bold text-center">Bekijk succescases</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 mt-12 md:mt-0 fade-in delay-300">
+                    <div class="relative floating">
+                        <div class="absolute -top-6 -left-6 w-24 h-24 bg-accent rounded-full opacity-20 animate-pulse"></div>
+                        <div class="relative bg-white rounded-2xl shadow-2xl overflow-hidden">
+                            <div class="video-container">
+                                <img src="performance-dashboard-2.png" alt="Dashboard" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6 bg-gray-50">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">Dashboard klant</h3>
+                                        <p class="text-sm text-gray-600">Resultaten laatste maanden</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <p class="text-green-600 font-bold text-xl">+247%</p>
+                                        <p class="text-xs text-gray-600">organisch verkeer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="py-12 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center bg-indigo-100 text-indigo-700 px-6 py-3 rounded-full shadow-sm">
+                    <i class="fas fa-star mr-2 text-yellow-400"></i>
+                    <span class="font-bold">Gemiddeld 4.9/5</span>
+                    <span class="mx-2 text-indigo-300">|</span>
+                    <span>45+ tevreden klanten</span>
+                    <i class="fas fa-heart ml-2 text-red-400"></i>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12 px-4">
+                <div class="logo-hover">
+                    <span class="text-gray-700 text-lg font-medium hover:text-primary transition-colors">De Doncker</span>
+                </div>
+                <div class="logo-hover">
+                    <span class="text-gray-700 text-lg font-medium hover:text-primary transition-colors">DS Cleaning</span>
+                </div>
+                <div class="logo-hover">
+                    <span class="text-gray-700 text-lg font-medium hover:text-primary transition-colors">Vissershof</span>
+                </div>
+                <div class="logo-hover">
+                    <span class="text-gray-700 text-lg font-medium hover:text-primary transition-colors">Otentik Wellness</span>
+                </div>
+                <div class="logo-hover">
+                    <span class="text-gray-700 text-lg font-medium hover:text-primary transition-colors">Conell BV</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Onze premium diensten</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Alles wat je nodig hebt voor digitale groei, onder één dak</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-search service-icon text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">SEO & Webdesign</h3>
+                        <p class="text-gray-600 mb-6">We zorgen dat je site gevonden wordt én converteert. Van technische optimalisatie tot gebruiksvriendelijke interfaces.</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Meer over web & SEO
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 px-8 py-4">
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Technische SEO-audit</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Conversie-optimalisatie</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Responsief webdesign</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-video service-icon text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Video & Design</h3>
+                        <p class="text-gray-600 mb-6">Trek aandacht en bouw merkherkenning op. Van professionele bedrijfsvideo's tot visuele identiteit.</p>
+                        <a href="#" class="text-purple-600 font-medium inline-flex items-center hover:text-purple-800">
+                            Bekijk video & designwerk
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 px-8 py-4">
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Bedrijfsvideo's</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Logo & huisstijl</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Social media content</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-robot service-icon text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">AI-oplossingen</h3>
+                        <p class="text-gray-600 mb-6">Automatiseer, schaal en innoveer met onze AI-integraties. Bespaar tijd en verhoog je productiviteit.</p>
+                        <a href="#" class="text-blue-600 font-medium inline-flex items-center hover:text-blue-800">
+                            Ontdek AI-tools
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 px-8 py-4">
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>AI-analyse</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Content generatie</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-secondary mr-3"></i>
+                                <span>Generative Engine Optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section class="py-20 bg-gradient-to-r from-primary to-primary-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 style="color: black;" class="text-3xl md:text-4xl font-bold mb-4">Resultaten waar het écht om draait</h2>
+                <p style="color: black;" class="text-xl opacity-90 max-w-3xl mx-auto">We meten ons succes aan de hand van jouw groei</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div style="background-color: white;" class="bg-white/10 p-8 rounded-xl backdrop-blur-sm hover:bg-white/20 transition">
+                    <div style="color: black;" class="text-5xl font-bold mb-4">+75%</div>
+                    <h3 style="color: #4338CA;" class="text-xl font-semibold mb-3">Meer bezoekers</h3>
+                    <p style="color: #1F2937;" class="opacity-90">Gemiddelde stijging in organisch verkeer binnen 6 maanden</p>
+                </div>
+                
+                <div style="background-color: white;" class="bg-white/10 p-8 rounded-xl backdrop-blur-sm hover:bg-white/20 transition">
+                    <div style="color: black;" class="text-5xl font-bold mb-4">Positie 1-3</div>
+                    <h3 style="color: #4338CA;" class="text-xl font-semibold mb-3">In Google</h3>
+                    <p style="color: black;" class="opacity-90">Van pagina 4 naar top 3 voor belangrijke zoektermen</p>
+                </div>
+                
+                <div style="background-color: white;" class="bg-white/10 p-8 rounded-xl backdrop-blur-sm hover:bg-white/20 transition">
+                    <div style="color: black;" class="text-5xl font-bold mb-4">5% - 20%</div>
+                    <h3 style="color: #4338CA;" class="text-xl font-semibold mb-3">Meer conversies</h3>
+                    <p style="color: black;" class="opacity-90">Dankzij betere landingspagina's en gebruikerservaringen</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="cases" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Onze succescases</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Echte resultaten voor echte bedrijven</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop" alt="Case study" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-medium px-2.5 py-0.5 rounded">SEO + Website</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Dakwerken Van den Driessche</h3>
+                        <p class="text-gray-600 mb-4">Website + Lokale SEO strategie</p>
+                        <p class="text-gray-700 mb-4"><strong>Van pagina 10 naar positie 2 in Google.</strong> Verdrievoudiging van aanvragen.</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Bekijk case
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop" alt="Case study" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-purple-100 text-purple-800 text-xs font-medium px-2.5 py-0.5 rounded">SEO + Redesign</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">De Doncker</h3>
+                        <p class="text-gray-600 mb-4">Van verouderde trage website</p>
+                        <p class="text-gray-700 mb-4">naar een moderne geoptimaliseerde website</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Bekijk case
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop" alt="Case study" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded">SEO + Boekingsmodule</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Otentik Wellness</h3>
+                        <p class="text-gray-600 mb-4">+230% bezoekers in 3 maanden</p>
+                        <p class="text-gray-700 mb-4">SEO + herontwerp website met online reserveringssysteem</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Bekijk case
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-gray-300 text-base font-medium rounded-full text-gray-700 bg-white hover:bg-gray-50 card-hover">
+                    Bekijk alle succescases
+                    <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Laatste inzichten & tips</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Blijf op de hoogte van digitale trends en strategieën</p>
+            </div>
+            
+            <div id="blog-posts-container" class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop" alt="Blog post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-sm text-gray-500">12 september 2024</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Hoe kappers 5-10 nieuwe klanten per maand krijgen</h3>
+                        <p class="text-gray-600 mb-4">Bewezen strategieën die werken voor kapsalons en zelfstandige kappers om consistent nieuwe klanten aan te trekken.</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Lees meer
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071&auto=format&fit=crop" alt="Blog post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-sm text-gray-500">16 januari 2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Is jouw WordPress website al gehackt zonder dat je het weet?</h3>
+                        <p class="text-gray-600 mb-4">Elke 39 seconden wordt er een website gehackt. WordPress is het #1 doelwit voor cybercriminelen.</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Lees meer
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <img src="https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?q=80&w=2071&auto=format&fit=crop" alt="Blog post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-sm text-gray-500">18 maart 2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">één verouderde plugin kan je hele website onderuit halen</h3>
+                        <p class="text-gray-600 mb-4">Hackers richten zich specifiek op verouderde WordPress plugins omdat ze weten dat veel ondernemers ze vergeten bij te werken.</p>
+                        <a href="#" class="text-primary font-medium inline-flex items-center hover:text-primary-dark">
+                            Lees meer
+                            <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-gray-300 text-base font-medium rounded-full text-gray-700 bg-white hover:bg-gray-50 card-hover">
+                    Bekijk alle blogs
+                    <i class="fas fa-arrow-right ml-2 transition-transform group-hover:translate-x-1"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:grid md:grid-cols-2 md:gap-12 items-center">
+                <div class="mb-12 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Slimmer groeien met AI</h2>
+                    <p class="text-xl text-gray-600 mb-8">Onze geavanceerde AI-oplossingen helpen je tijd te besparen, processen te automatiseren en betere resultaten te behalen.</p>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2 mr-4">
+                                <i class="fas fa-comments text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">AI data analyses</h3>
+                                <p class="text-gray-600">Ondersteuning die leert van jouw data</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2 mr-4">
+                                <i class="fas fa-pen-fancy text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">AI-copy voor landingspagina's</h3>
+                                <p class="text-gray-600">Geoptimaliseerde teksten die converteren</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 rounded-full p-2 mr-4">
+                                <i class="fas fa-film text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">AI optimalisaties</h3>
+                                <p class="text-gray-600">Kijk waar de pijnpunten liggen en optimaliseer deze</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white border border-blue-200 rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="p-4 bg-gradient-to-r from-blue-100 to-blue-200 border-b border-blue-300 flex justify-between items-center">
+                        <p class="text-base font-medium text-blue-800">AI SEO Tips</p>
+                        <button class="text-blue-700 hover:text-white transition-colors bg-blue-200 px-3 py-2 rounded-lg border border-blue-300 hover:bg-blue-500 hover:border-blue-600">
+                            <i class="far fa-copy"></i> <span class="text-xs ml-1">COPY</span>
+                        </button>
+                    </div>
+                    <pre class="p-4 text-blue-800 text-left text-sm max-h-80 overflow-auto font-mono bg-blue-50 hover:bg-blue-100 transition cursor-pointer">Concrete strategieën om jouw content te optimaliseren voor AI-gebaseerde zoekmachines. Focus op natuurlijke taal, contextuele relevantie en gebruikersintentie.</pre>
+                    <div class="p-4 text-center border-t border-blue-200">
+                        <a href="#" class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-medium inline-flex items-center border border-blue-300 hover:bg-blue-500 hover:text-white hover:border-blue-600">
+                            Bekijk prompt library
+                            <i class="fas fa-arrow-right ml-2 text-sm transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                        <p class="text-blue-600 text-xs mt-2">500+ prompts beschikbaar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center">
+                <div class="md:w-1/3 mb-12 md:mb-0 md:pr-12">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=1973&auto=format&fit=crop" alt="Jitware team" class="rounded-lg shadow-xl">
+                        <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-lg shadow-lg">
+                            <div class="flex items-center">
+                                <div class="bg-primary p-3 rounded-full mr-4 text-white">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-800">Jens Van den Eeckhout</p>
+                                    <p class="text-sm text-gray-600">Oprichter & SEO expert</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Wie we zijn & waarom we dit doen</h2>
+                    <p class="text-gray-600 mb-6">Bij Jitware geloven we dat elk bedrijf verdient om gevonden te worden. Opgericht in 2021 en inmiddels uitgegroeid tot een team van freelanders, combineren we creativiteit met data-gedreven strategieën om meetbare resultaten te leveren.</p>
+                    <p class="text-gray-600 mb-8">Onze aanpak is gebaseerd op transparantie, samenwerking en een diep begrip van jouw unieke uitdagingen. We zijn niet alleen je digitale partner, maar een verlengstuk van je team dat meedenkt in kansen en oplossingen.</p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a style="color: white;" href="#contact" class="btn-primary px-8 py-4 rounded-full font-bold text-center">Maak kennis met ons team</a>
+                        <a href="#contact" class="btn-secondary px-8 py-4 rounded-full font-bold text-center border-2 border-gray-300 text-gray-700 hover:bg-gray-100">
+                            <i class="fas fa-play-circle mr-2"></i>
+                            Contacteer ons
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gradient-to-r from-primary to-primary-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 style="color: black;" class="text-3xl md:text-4xl font-bold mb-4">Klaar om meer bezoekers te krijgen?</h2>
+                <p style="color: black;" class="text-xl opacity-90 max-w-3xl mx-auto">Laten we samenwerken aan jouw digitale groei</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/2 p-10 text-gray-900">
+                            <form>
+                                <div class="mb-6">
+                                    <label for="name" class="block text-gray-700 font-medium mb-2">Naam *</label>
+                                    <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label for="email" class="block text-gray-700 font-medium mb-2">Email *</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label for="phone" class="block text-gray-700 font-medium mb-2">Telefoon</label>
+                                    <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary">
+                                </div>
+                                
+                                <div class="mb-6">
+                                    <label for="message" class="block text-gray-700 font-medium mb-2">Hoe kunnen we je helpen? *</label>
+                                    <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required></textarea>
+                                </div>
+                                
+                                <div class="flex flex-col sm:flex-row gap-4">
+                                    <button style="color: white;" type="submit" class="btn-primary px-8 py-4 rounded-full font-bold">
+                                        Vraag een gratis strategiegesprek aan
+                                    </button>
+                                    <button type="submit" class="bg-white border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition">
+                                        Offerte aanvragen
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="md:w-1/2 bg-primary-dark p-10">
+                            <h3 class="text-2xl font-bold mb-6">Neem contact op</h3>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 bg-primary rounded-full p-3 mr-4">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold mb-1">Adres</h4>
+                                        <p class="opacity-90">Prinsdaal 63, 9420 Erpe-Mere</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 bg-primary rounded-full p-3 mr-4">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold mb-1">Email</h4>
+                                        <p class="opacity-90">info@jitware.be</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 bg-primary rounded-full p-3 mr-4">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold mb-1">Telefoon</h4>
+                                        <p class="opacity-90">04 72 85 49 46</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-10">
+                                <h4 class="font-bold mb-4">Volg ons</h4>
+                                <div class="flex space-x-4">
+                                    <a href="#" class="bg-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-dark transition">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="bg-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-dark transition">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="bg-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-dark transition">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Jitware</h3>
+                    <p class="text-gray-400">Jouw partner in digitale groei. Webdesign, SEO, video en AI-oplossingen onder één dak.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Navigatie</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Diensten</a></li>
+                        <li><a href="#cases" class="text-gray-400 hover:text-white transition">Cases</a></li>
+                        <li><a href="#blog" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Diensten</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">SEO & webdesign</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Video & grafisch ontwerp</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">AI-oplossingen</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Conversie-optimalisatie</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Online strategie</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <address class="not-italic text-gray-400">
+                        <p class="mb-2">Prinsdaal 63</p>
+                        <p class="mb-2">9420 Erpe-Mere</p>
+                        <p class="mb-2">België</p>
+                        <p class="mb-4">info@jitware.be</p>
+                        <p>BTW: BE0123.456.789</p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800">
+                <div class="md:flex md:items-center md:justify-between">
+                    <div class="flex space-x-6 mb-4 md:mb-0">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="text-gray-400 text-sm">
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#" class="hover:text-white transition">Privacybeleid</a>
+                            <a href="#" class="hover:text-white transition">Cookiebeleid</a>
+                            <a href="#" class="hover:text-white transition">Algemene voorwaarden</a>
+                            <span>© 2025 Jitware. Alle rechten voorbehouden.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
